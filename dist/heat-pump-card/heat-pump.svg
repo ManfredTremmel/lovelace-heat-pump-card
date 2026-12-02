@@ -484,7 +484,7 @@
         <use id="useHeatingPumpBladeWheelInner3" transform="translate(0,-240)" xlink:href="#gCirculatingPumpBladeWheelInner"/>
       </g>
     </g>
-    <path id="pathPipeToHP2" d="m 997,190 v 75" />
+    <path id="pathPipeToHP2" d="m 997,190 v 75" style="display: inline;" />
     <g id="gHeaterCircuit2" style="display: inline;">
       <g id="gHeaterCircuitFloor2" transform="translate(0,75)" style="display: none;">
         <path id="pathFloor2" d="m 850,75 75,0 15,50 -105,0 z" />
