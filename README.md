@@ -11,7 +11,7 @@ Home Assistant dashboard card displaying heat pump parameters
 
 ### Easiest method:
 
-✨ Install via HACS
+✨ Via the Marketplace or HACS (recommended)
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=ManfredTremmel&repository=lovelace-heat-pump-card)
 
@@ -159,4 +159,4 @@ additional binary_sensors I've created as helper to translate the heat pump mode
 ## Contribution
 
 Contributions are welcome! Submit pull requests or open issues for bugs, enhancements, or feature requests.
-For translations to unsupported languages, you can use [en.json](./dist/heat-pump-card/en.json) as template.
+For translations to unsupported languages, you can use [en.json](https://github.com/ManfredTremmel/lovelace-heat-pump-card/blob/main/dist/heat-pump-card/en.jsonn) as template.
